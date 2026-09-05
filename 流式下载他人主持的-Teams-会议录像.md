@@ -1,5 +1,8 @@
 # 流式下载他人主持的 Teams 会议录像
 
+[English](Stream-Download-Teams-Recordings) | 简体中文
+
+
 Teams 会议录像默认保存在**组织者**的 OneDrive 或 SharePoint 中。当组织者（或租户策略）对录像设置了**阻止下载**时，在 Microsoft Teams 网页里只能播放、不能下载。ShareOneList 内置了**流式提取**功能：只要你有播放权限，就可以把录像保存为本地 MP4 文件。
 
 ## 工作原理

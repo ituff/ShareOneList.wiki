@@ -1,0 +1,12 @@
+# ShareOneList Wiki
+
+English | [简体中文](Home)
+
+ShareOneList is a file management tool focused on Microsoft 365. One app covers **Global (International) organization accounts, Global personal accounts, and China (21Vianet) accounts** on Windows (x64 / arm64) and macOS (Apple Silicon).
+
+- Project home: https://github.com/ituff/ShareOneList
+- Downloads: https://github.com/ituff/ShareOneList/releases
+
+## Guides
+
+- [[Stream-Download-Teams-Recordings]] — Save Teams meeting recordings that are blocked from downloading with the built-in streaming extractor
