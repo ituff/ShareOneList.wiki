@@ -1,6 +1,8 @@
 **ShareOneList**
 
 - [[Home|首页 / Home]]
+- [[入门指南|入门指南 (中文)]]
+- [[Getting-Started-Guide|Getting Started (English)]]
 
 **指南 / Guides**
 

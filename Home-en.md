@@ -9,4 +9,6 @@ ShareOneList is a file management tool focused on Microsoft 365. One app covers 
 
 ## Guides
 
+- [[Getting-Started-Guide]] — full walkthrough from install to browsing and downloading
+
 - [[Stream-Download-Teams-Recordings]] — Save Teams meeting recordings that are blocked from downloading with the built-in streaming extractor
