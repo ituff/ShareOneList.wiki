@@ -44,7 +44,16 @@ Files open in a new tab. Supported:
 - Downloads are managed centrally on the **Task Manager** page with progress and speed, pause/resume, and resume-after-restart
 - Drag local files into the window to upload
 
-## 6. More features
+## 6. Backup & restore
+
+**Settings → Backup**:
+
+- **Export config** writes all settings and accounts to a JSON backup file; use **Import config** on a new machine or after a reinstall to restore everything in one step
+- **Automatic backup**: pick a OneDrive sync folder and every settings or account change writes the latest backup there automatically — OneDrive syncs it to the cloud
+
+> Backups include settings and accounts but **no login credentials** — accounts need one re-login after a restore.
+
+## 7. More features
 
 - **Bookmarks**: pin frequently used folders and files for quick access
 - **Tools**: SharePoint link parsing, pushing downloads to external downloaders (Aria2 / Motrix / IDM)
