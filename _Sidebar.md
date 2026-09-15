@@ -9,6 +9,12 @@
 - [[流式下载他人主持的-Teams-会议录像|与我共享的 Teams 录像（中文）]]
 - [[Stream-Download-Teams-Recordings|Stream Teams recordings (English)]]
 
+**AI 功能 / AI Features**
+
+- [[AI-助手|AI 助手（中文）]] / [[AI-Assistant|AI Assistant (English)]]
+- [[AI-记忆|AI 记忆（中文）]] / [[AI-Memory|AI Memory (English)]]
+- [[站点地图|站点地图（中文）]] / [[Drive-Catalog-Sitemap|Site Map (English)]]
+
 **链接 / Links**
 
 - [项目主页 / Project](https://github.com/ituff/ShareOneList)
